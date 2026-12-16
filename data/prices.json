@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-16T11:16:54+07:00",
+  "updatedAt": "2026-12-17T02:25:18+07:00",
   "prices": {
     "FPT": {
-      "close": 48250,
+      "close": 47750,
       "prevClose": 48700,
       "date": "2026-12-16",
       "source": "VCI"
     },
     "PVD": {
-      "close": 15850,
+      "close": 15700,
       "prevClose": 15750,
       "date": "2026-12-16",
       "source": "VCI"
     },
     "MSR": {
-      "close": 54100,
+      "close": 54900,
       "prevClose": 52900,
       "date": "2026-12-16",
       "source": "VCI"
     },
     "VHM": {
-      "close": 57100,
+      "close": 57000,
       "prevClose": 58000,
       "date": "2026-12-16",
       "source": "VCI"
     },
     "VNM": {
-      "close": 54100,
+      "close": 53800,
       "prevClose": 54700,
       "date": "2026-12-16",
       "source": "VCI"
     },
     "TRC": {
-      "close": 18900,
+      "close": 19000,
       "prevClose": 18900,
       "date": "2026-12-16",
       "source": "VCI"
