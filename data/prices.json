@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-18T22:43:43+07:00",
+  "updatedAt": "2026-12-22T01:53:10+07:00",
   "prices": {
     "FPT": {
       "close": 47050,
-      "prevClose": 47750,
-      "date": "2026-12-18",
+      "prevClose": 47050,
+      "date": "2026-12-21",
       "source": "VCI"
     },
     "PVD": {
-      "close": 16250,
-      "prevClose": 15650,
-      "date": "2026-12-18",
+      "close": 15750,
+      "prevClose": 16250,
+      "date": "2026-12-21",
       "source": "VCI"
     },
     "MSR": {
-      "close": 51000,
-      "prevClose": 51500,
-      "date": "2026-12-18",
+      "close": 48000,
+      "prevClose": 51000,
+      "date": "2026-12-21",
       "source": "VCI"
     },
     "VHM": {
-      "close": 55400,
-      "prevClose": 55700,
-      "date": "2026-12-18",
+      "close": 53400,
+      "prevClose": 55400,
+      "date": "2026-12-21",
       "source": "VCI"
     },
     "VNM": {
-      "close": 52000,
-      "prevClose": 51800,
-      "date": "2026-12-18",
+      "close": 53700,
+      "prevClose": 52000,
+      "date": "2026-12-21",
       "source": "VCI"
     },
     "TRC": {
-      "close": 19000,
-      "prevClose": 18950,
-      "date": "2026-12-18",
+      "close": 18800,
+      "prevClose": 19000,
+      "date": "2026-12-21",
       "source": "VCI"
     },
     "MSN": {
-      "close": 65500,
-      "prevClose": 66000,
-      "date": "2026-12-18",
+      "close": 63000,
+      "prevClose": 65500,
+      "date": "2026-12-21",
       "source": "VCI"
     }
   }
